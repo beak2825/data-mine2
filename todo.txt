@@ -1,0 +1,2 @@
+hash every file and keep hashes.log or .csv so we can have that data
+don't request the same url again, add a time of 5h until scraping a same url again
